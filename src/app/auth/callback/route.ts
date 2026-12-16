@@ -2,7 +2,13 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createSaasServerClient } from "@/lib/supabase/saas-server";
 
 function safeNextPath(value: string | null) {
-  if (!value || !value.startsWith("/") || value.startsWith("//")) {
+  if (
+    !value ||
+    !value.startsWith("/") ||
+    value.startsWith("//") ||
+    value.includes("\\") ||
+    value.includes("://")
+  ) {
     return "/workspace";
   }
   return value;
