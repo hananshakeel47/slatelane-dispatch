@@ -162,7 +162,7 @@ export default function BusinessAnalyzer() {
               <>
                 <p className="mt-2 text-2xl font-semibold text-white">{number.format(results.targetLoads)} loads / month</p>
                 <p className="mt-1 text-sm leading-6 text-slate-400">
-                  Required to cover fixed costs and reach your {money.format(targetProfit)} target. {results.loadGap === 0 ? "Your current volume meets or exceeds this target." : `You need approximately ${number.format(results.loadGap)} additional loads per month.`}
+                  Required to cover fixed costs and reach your {money.format(targetProfit)} target. {results.loadGap === 0 ? "Your current volume meets or exceeds this target." : `You need approximately ${number.format(results.loadGap ?? 0)} additional loads per month.`}
                 </p>
               </>
             )}
