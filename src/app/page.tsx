@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/hero/Hero";
 import Services from "@/components/Services/Services";
 import Contact from "@/components/Contact/Contact";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -16,7 +17,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
             name: "SlateLane Dispatch",
-            url: "https://slatelanedispatch.com",
+            url: "https://www.slatelanedispatch.com",
             email: "contact@slatelanedispatch.com",
             telephone: "+17734922051",
             areaServed: "United States",
@@ -31,6 +32,7 @@ export default function Home() {
       <Hero />
       <Services />
       <Contact />
+      <Footer />
     </>
   );
 }

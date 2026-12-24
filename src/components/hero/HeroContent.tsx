@@ -1,5 +1,3 @@
-"use client";
-
 import HeroButtons from "./HeroButtons";
 import HeroStats from "./HeroStats";
 

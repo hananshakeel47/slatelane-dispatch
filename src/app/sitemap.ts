@@ -1,12 +1,18 @@
 import type { MetadataRoute } from "next";
 
+const baseUrl = "https://www.slatelanedispatch.com";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://slatelanedispatch.com",
-      lastModified: new Date(),
+      url: baseUrl,
       changeFrequency: "weekly",
       priority: 1,
+    },
+    {
+      url: `${baseUrl}/ai`,
+      changeFrequency: "monthly",
+      priority: 0.7,
     },
   ];
 }

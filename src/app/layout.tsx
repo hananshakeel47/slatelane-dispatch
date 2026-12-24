@@ -3,9 +3,8 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    "https://www.slatelanedispatch.com"
-  ),
+  metadataBase: new URL("https://www.slatelanedispatch.com"),
+  alternates: { canonical: "/" },
 
   title: {
     default:

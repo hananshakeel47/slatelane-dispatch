@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://slatelanedispatch.com/sitemap.xml",
+    sitemap: "https://www.slatelanedispatch.com/sitemap.xml",
   };
 }
