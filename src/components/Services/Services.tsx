@@ -41,7 +41,7 @@ export default function Services() {
   ];
 
   return (
-    <section className="bg-black py-24">
+    <section id="services" className="bg-black py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-5xl font-bold text-white">
