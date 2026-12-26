@@ -130,7 +130,7 @@ export default function ContactForm() {
         disabled={loading}
         className="w-full rounded-xl bg-sky-500 py-4 font-semibold text-white transition hover:bg-sky-400 disabled:cursor-not-allowed disabled:opacity-50"
       >
-        {loading ? "Sending..." : "Book Free Consultation"}
+        {loading ? "Sending..." : "Send consultation request"}
       </button>
     </form>
   );
