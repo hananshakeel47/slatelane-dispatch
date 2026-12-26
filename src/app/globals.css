@@ -239,3 +239,8 @@ html.motion-ready [data-reveal] { opacity: 0; transform: translateY(22px); trans
   .mobile-menu > a:not(.button) { padding: 14px 0; color: #c2cfda; border-bottom: 1px solid var(--line); font-size: 14px; }
   .mobile-menu .button { margin-top: 16px; }
 }
+
+:where(a, button, input, textarea):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
