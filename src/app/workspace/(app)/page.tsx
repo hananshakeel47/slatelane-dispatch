@@ -3,11 +3,11 @@ export default function WorkspaceHomePage() {
     <section className="mx-auto max-w-7xl px-6 py-12">
       <p className="text-xs font-semibold uppercase tracking-[0.22em] text-sky-300">Workspace overview</p>
       <h1 className="mt-3 text-3xl font-bold tracking-tight">Your dispatch workspace</h1>
-      <p className="mt-3 max-w-2xl text-slate-400">The secure workspace foundation is active. Business analysis is now available; prospect discovery, AI outreach, campaign management, conversations, and analytics will follow in subsequent increments.</p>
+      <p className="mt-3 max-w-2xl text-slate-400">The secure workspace foundation is active. Business analysis is available. Prospect discovery filters are being prepared; live carrier search will follow after data access controls are verified. AI outreach, campaigns, conversations, and analytics will follow in later increments.</p>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {[
           ["Business analyzer", "Review your dispatch operation and identify growth opportunities.", "/workspace/business-analyzer"],
-          ["Prospect discovery", "Find trucking businesses and qualified prospects.", null],
+          ["Prospect discovery", "Prepare FMCSA carrier searches and qualification filters.", "/workspace/prospect-discovery"],
           ["AI outreach", "Prepare personalized outreach for your review.", null],
           ["Campaigns", "Organize approved outreach into manageable campaigns.", null],
           ["Conversations", "Keep customer and prospect communication organized.", null],
