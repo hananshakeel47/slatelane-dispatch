@@ -28,6 +28,20 @@ export async function POST(request: Request) {
     );
   }
 
+  const origin = request.headers.get("origin");
+  let originHost = "";
+  try {
+    originHost = origin ? new URL(origin).hostname.toLowerCase() : "";
+  } catch {
+    originHost = "";
+  }
+  if (!["slatelanedispatch.com", "www.slatelanedispatch.com"].includes(originHost)) {
+    return NextResponse.json(
+      { success: false, error: "Request origin is not allowed." },
+      { status: 403 },
+    );
+  }
+
   try {
     const body = await request.json();
     const name = clean(body?.name);
