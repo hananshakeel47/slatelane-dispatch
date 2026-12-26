@@ -101,9 +101,9 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         {children}
 
-        <GoogleAnalytics
-          gaId="G-R5KVM3BG30"
-        />
+        {process.env.VERCEL_ENV === "production" ? (
+          <GoogleAnalytics gaId="G-R5KVM3BG30" />
+        ) : null}
       </body>
     </html>
   );
