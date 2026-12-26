@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState } from "react";\nimport { sendGAEvent } from "@next/third-parties/google";
 
 const links = [
   { label: "Services", href: "#services" },
@@ -31,7 +31,7 @@ export default function Navbar() {
           </a>
         </div>
 
-        <button type="button" className="mobile-menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-controls="mobile-navigation" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <button type="button" className="mobile-menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-controls="mobile-navigation" aria-expanded={open} onClick={() => { setOpen(!open); sendGAEvent({ event: "mobile_navigation_toggle", expanded: !open }); }}>
           <span /><span />
         </button>
       </nav>
@@ -40,7 +40,7 @@ export default function Navbar() {
         <div id="mobile-navigation" className="mobile-menu">
           {links.map((link) => <a key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</a>)}
           <a href="/workspace/sign-in" onClick={() => setOpen(false)}>Client login</a>
-          <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">Book a strategy call ↗</a>
+          <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer" onClick={() => sendGAEvent({ event: "booking_cta_click", placement: "mobile_menu" })}>Book a strategy call ↗</a>
         </div>
       )}
     </header>
