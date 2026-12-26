@@ -1,9 +1,6 @@
 import Script from "next/script";
-
 import Navbar from "@/components/Navbar";
-import Hero from "@/components/hero/Hero";
-import Services from "@/components/Services/Services";
-import Contact from "@/components/Contact/Contact";
+import PremiumHome from "@/components/PremiumHome";
 
 export default function Home() {
   return (
@@ -21,16 +18,12 @@ export default function Home() {
             telephone: "+17734922051",
             areaServed: "United States",
             serviceType: "Truck Dispatch Services",
-            description:
-              "Professional truck dispatch services helping owner-operators and small fleets maximize profits with high-paying freight across the USA.",
+            description: "Professional truck dispatch services helping owner-operators and small fleets coordinate freight across the United States.",
           }),
         }}
       />
-
       <Navbar />
-      <Hero />
-      <Services />
-      <Contact />
+      <PremiumHome />
     </>
   );
 }
