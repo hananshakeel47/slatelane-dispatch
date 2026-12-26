@@ -1,39 +1,48 @@
+"use client";
+
+import { useState } from "react";
+
+const links = [
+  { label: "Services", href: "#services" },
+  { label: "How it works", href: "#process" },
+  { label: "Equipment", href: "#equipment" },
+  { label: "Contact", href: "#contact" },
+];
+
 export default function Navbar() {
+  const [open, setOpen] = useState(false);
+
   return (
-    <nav className="sticky top-0 z-50 border-b border-white/10 bg-black/80 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-        <a href="/" className="text-2xl font-black tracking-tight text-white">
-          Slate<span className="text-sky-400">Lane</span>
-          <span className="ml-2 text-base font-medium text-gray-400">
-            Dispatch
-          </span>
+    <header className="site-nav">
+      <nav className="nav-shell" aria-label="Main navigation">
+        <a href="/" className="brand" aria-label="SlateLane Dispatch home">
+          <span className="brand-mark">S</span>
+          <span className="brand-word">Slate<span>Lane</span><small>DISPATCH</small></span>
         </a>
 
-        <div className="hidden md:flex items-center gap-8">
-          <a
-            href="#services"
-            className="text-gray-300 transition hover:text-sky-400"
-          >
-            Services
-          </a>
+        <div className="desktop-links">
+          {links.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
+        </div>
 
-          <a
-            href="#contact"
-            className="text-gray-300 transition hover:text-sky-400"
-          >
-            Contact
-          </a>
-
-          <a
-            href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-full bg-sky-500 px-6 py-3 font-semibold text-white transition hover:bg-sky-400"
-          >
-            Schedule a Call
+        <div className="nav-actions">
+          <a className="nav-login" href="/workspace/sign-in">Client login</a>
+          <a className="button button-small button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">
+            Book a strategy call <span aria-hidden="true">↗</span>
           </a>
         </div>
-      </div>
-    </nav>
+
+        <button className="mobile-menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
+          <span /><span />
+        </button>
+      </nav>
+
+      {open && (
+        <div className="mobile-menu">
+          {links.map((link) => <a key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</a>)}
+          <a href="/workspace/sign-in" onClick={() => setOpen(false)}>Client login</a>
+          <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">Book a strategy call ↗</a>
+        </div>
+      )}
+    </header>
   );
 }
