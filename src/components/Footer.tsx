@@ -1,32 +1,21 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-black">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-10 md:flex-row">
-
+    <footer className="site-footer">
+      <div className="footer-inner">
         <div>
-          <h2 className="text-2xl font-black text-white">
-            Slate<span className="text-sky-400">Lane</span>
-            <span className="ml-2 text-base font-medium text-gray-400">
-              Dispatch
-            </span>
-          </h2>
-
-          <p className="mt-3 max-w-md text-sm text-gray-400">
-            Dedicated dispatch support for owner operators and small fleets.
-          </p>
+          <a href="/" className="brand">
+            <span className="brand-mark">S</span>
+            <span className="brand-word">Slate<span>Lane</span><small>DISPATCH</small></span>
+          </a>
+          <p className="footer-copy" style={{maxWidth:420,marginTop:14}}>Dispatch support for owner-operators and small fleets across the United States.</p>
         </div>
-
-        <div className="text-center md:text-right">
-          <p className="text-sm text-gray-400">
-            contact@slatelanedispatch.com
-          </p>
-
-          <p className="mt-2 text-sm text-gray-500">
-            © {new Date().getFullYear()} SlateLane Dispatch.
-            All Rights Reserved.
-          </p>
+        <div className="footer-links">
+          <a href="#services">Services</a>
+          <a href="#process">How it works</a>
+          <a href="#contact">Contact</a>
+          <a href="/workspace/sign-in">Client login</a>
         </div>
-
+        <p className="footer-copy">© {new Date().getFullYear()} SlateLane Dispatch. All rights reserved.</p>
       </div>
     </footer>
   );
