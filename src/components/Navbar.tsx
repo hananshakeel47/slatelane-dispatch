@@ -31,13 +31,13 @@ export default function Navbar() {
           </a>
         </div>
 
-        <button className="mobile-menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
+        <button type="button" className="mobile-menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-controls="mobile-navigation" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span /><span />
         </button>
       </nav>
 
       {open && (
-        <div className="mobile-menu">
+        <div id="mobile-navigation" className="mobile-menu">
           {links.map((link) => <a key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</a>)}
           <a href="/workspace/sign-in" onClick={() => setOpen(false)}>Client login</a>
           <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">Book a strategy call ↗</a>
