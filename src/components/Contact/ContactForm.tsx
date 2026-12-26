@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState } from "react";\nimport { sendGAEvent } from "@next/third-parties/google";
 import ContactInput from "./ContactInput";
 
 type SubmissionStatus = "idle" | "success" | "error";
@@ -36,7 +36,7 @@ export default function ContactForm() {
         throw new Error(result?.error || "We could not submit your request. Please try again.");
       }
 
-      setStatus("success");
+      sendGAEvent({ event: "generate_lead", form_name: "website_contact" });\n      setStatus("success");
       setForm({ name: "", email: "", phone: "", message: "" });
     } catch (error) {
       setStatus("error");
