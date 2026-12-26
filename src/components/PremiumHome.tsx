@@ -106,8 +106,8 @@ export default function PremiumHome() {
           </div>
           <div className="process-grid">
             <article className="process-step" data-reveal><span className="step-number">01 / DISCOVER</span><h3>Tell us how you run</h3><p>Share your equipment, preferred lanes, schedule and what you want to improve.</p></article>
-            <article className="process-step"><span className="step-number">02 / ALIGN</span><h3>Build your dispatch plan</h3><p>Discuss fit, communication, operating preferences and the services you need.</p></article>
-            <article className="process-step"><span className="step-number">03 / MOVE</span><h3>Coordinate with confidence</h3><p>Work with your dispatch contact to review opportunities and coordinate each load.</p></article>
+            <article className="process-step" data-reveal><span className="step-number">02 / ALIGN</span><h3>Build your dispatch plan</h3><p>Discuss fit, communication, operating preferences and the services you need.</p></article>
+            <article className="process-step" data-reveal><span className="step-number">03 / MOVE</span><h3>Coordinate with confidence</h3><p>Work with your dispatch contact to review opportunities and coordinate each load.</p></article>
           </div>
         </div>
       </section>
