@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";\nimport { sendGAEvent } from "@next/third-parties/google";
+import { useState } from "react";
+import { sendGAEvent } from "@next/third-parties/google";
 
 const links = [
   { label: "Services", href: "#services" },
