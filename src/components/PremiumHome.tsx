@@ -142,7 +142,7 @@ export default function PremiumHome() {
             <h2>Different trucks.<br /><span style={{color:"var(--blue)"}}>One clear focus.</span></h2>
             <p>Dispatch support should reflect the equipment you operate and the freight you want to run. Select a category to see how we approach it.</p>
             <div className="equipment-tabs" role="group" aria-label="Select equipment type">
-              {(Object.keys(equipment) as Array<keyof typeof equipment>).map((item) => <button key={item} className="equipment-tab" aria-pressed={activeEquipment === item} onClick={() => setActiveEquipment(item)}>{item}</button>)}
+              {(Object.keys(equipment) as Array<keyof typeof equipment>).map((item) => <button key={item} className="equipment-tab" aria-pressed={activeEquipment === item} onClick={() => { setActiveEquipment(item); sendGAEvent({ event: "equipment_interest_select", equipment_type: item }); }}>{item}</button>)}
             </div>
           </div>
           <div className="equipment-panel" data-reveal aria-live="polite">
