@@ -230,3 +230,12 @@ button, input, textarea { font: inherit; }
 html.motion-ready [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.75,.25,1); }
 [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) { html.motion-ready [data-reveal] { opacity: 1; transform: none; transition: none; } }
+
+@media (min-width: 681px) and (max-width: 820px) {
+  .desktop-links, .nav-actions { display: none; }
+  .mobile-menu-button { display: flex; flex-direction: column; gap: 6px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: transparent; }
+  .mobile-menu-button span { display: block; width: 19px; height: 1px; background: white; }
+  .mobile-menu { display: flex; flex-direction: column; gap: 0; padding: 8px 24px 22px; border-top: 1px solid var(--line); background: #0a111a; }
+  .mobile-menu > a:not(.button) { padding: 14px 0; color: #c2cfda; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .mobile-menu .button { margin-top: 16px; }
+}
