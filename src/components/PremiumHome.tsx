@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";\nimport { sendGAEvent } from "@next/third-parties/google";
 import Contact from "@/components/Contact/Contact";
 import Footer from "@/components/Footer";
 
@@ -55,7 +55,7 @@ export default function PremiumHome() {
             <h1>More than a load.<br /><span>A better way</span> to move.</h1>
             <p>Dispatch support built around your trucking business. We help owner-operators and small fleets source freight, coordinate the details and make every next move with greater clarity.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">Book your free consultation <span>↗</span></a>
+              <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer" onClick={() => sendGAEvent({ event: "booking_cta_click", placement: "homepage" })}>Book your free consultation <span>↗</span></a>
               <a className="button button-outline" href="#services">Explore our services <span>↓</span></a>
             </div>
             <div className="hero-note"><span className="status-dot" /> Built for independent operators and growing fleets</div>
@@ -157,7 +157,7 @@ export default function PremiumHome() {
       <section className="final-cta">
         <div className="final-cta-inner">
           <div><span className="eyebrow">Your next move starts here</span><h2>Let's build a dispatch plan around your business.</h2></div>
-          <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer">Talk with SlateLane <span>↗</span></a>
+          <a className="button button-primary" href="https://calendly.com/contact-slatelanedispatch/free-dispatch-consultation" target="_blank" rel="noopener noreferrer" onClick={() => sendGAEvent({ event: "booking_cta_click", placement: "homepage" })}>Talk with SlateLane <span>↗</span></a>
         </div>
       </section>
 
