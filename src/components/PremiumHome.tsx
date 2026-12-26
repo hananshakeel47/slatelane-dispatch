@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";\nimport { sendGAEvent } from "@next/third-parties/google";
+import { useEffect, useState } from "react";
+import { sendGAEvent } from "@next/third-parties/google";
 import Contact from "@/components/Contact/Contact";
 import Footer from "@/components/Footer";
 
