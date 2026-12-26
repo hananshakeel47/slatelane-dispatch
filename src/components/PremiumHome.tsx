@@ -22,8 +22,9 @@ const equipment = {
 
 export default function PremiumHome() {
   useEffect(() => {
+    if (!("IntersectionObserver" in window)) return;
+
     const elements = document.querySelectorAll<HTMLElement>("[data-reveal]");
-    document.documentElement.classList.add("motion-ready");
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -34,6 +35,8 @@ export default function PremiumHome() {
     }, { threshold: 0.12 });
 
     elements.forEach((element) => observer.observe(element));
+    document.documentElement.classList.add("motion-ready");
+
     return () => {
       observer.disconnect();
       document.documentElement.classList.remove("motion-ready");
